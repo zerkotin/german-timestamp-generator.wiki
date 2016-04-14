@@ -7,13 +7,13 @@ include the JS file in your sources, and use as follows:
 
 lets say you already have the wanted time already from a date picker, but its in your local timezone.
 
-<code>
+
     var local = new Date(2016, 3, 14, 15, 0); //Thu Apr 14 2016 15:00:00 GMT+0600 
     var german = germanTimezoneConverterUtil.convertLocalDateToGermanTimezone(local); ////Thu Apr 14 2016 15:00:00 GMT+0200
     
     //you can save it to db now
     somePersistenceLayer.save(german);
-</code>
+
 
 you can do the same thing backwards when you get it from the server in order to show it show it in local time:
 
