@@ -1,5 +1,4 @@
-<code>
-var someObject = {
+    var someObject = {
     /**
      * returns the timestamp of the last sunday of a given year and month in UTC
      * @param year 4 digit year
@@ -131,5 +130,4 @@ var someObject = {
         var timezoneOffsetInMinutes = this.isDaylightSavingTimeInGermany(germanDate) ? 120 : 60;
         return new Date(germanDate.getTime() + (now.getTimezoneOffset() + timezoneOffsetInMinutes)*60000) //60*1000
     }
-};
-</code>
+    };
