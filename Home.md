@@ -17,15 +17,14 @@ lets say you already have the wanted time already from a date picker, but its in
 
 you can do the same thing backwards when you get it from the server in order to show it show it in local time:
 
-<code>
+
     var german = somePersistenceLayer.fetch();
     var local = germanTimezoneConverterUtil.convertGermanDateToLocalTimezone(german);
     
     //now you can use local in some renderer or update your ui
     someUIComponent.setDate(local);
-</code>
+
 
 you can also create a german timezone date with specific year, month, day, hours and minutes with the following API:
-<code>
+
     var german = germanTimezoneConverterUtil.createDateInGermanTimezone(2016, 4, 14, 15, 0);
-</code>
