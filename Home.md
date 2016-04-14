@@ -9,7 +9,7 @@
      */
     getLastSundayOfMonthTimestamp: function getLastSundayOfMonthTimestamp(year, month, daysInMonth) {
         var date =  new Date(Date.UTC(year, month -1, daysInMonth, 0, 0));
-        for(var i=date.getDate(); i>0 && date.getDay() !== 0; i--) { //getDay == 0 is sunday
+        for(var i = daysInMonth; i>0 && date.getDay() !== 0; i--) { //getDay == 0 is sunday
             date.setDate(i);
         }
         return Date.UTC(year, month -1, date.getDate(), 0, 0); //returning the right day
